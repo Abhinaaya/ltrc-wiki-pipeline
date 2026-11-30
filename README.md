@@ -1,5 +1,14 @@
 # Wikipedia → SciWiki Translation Pipeline
 
+> **Why this project matters to me.** Most good science writing online is in English. This pipeline
+> takes real Wikipedia science articles and turns them into Telugu pages on the LTRC SciWiki, with the
+> text, the pictures, the formulas and every reference carried across, so that someone who thinks in
+> Telugu can read about enzymes, hormones or chemistry in their own language. Getting there meant
+> chasing down some very odd problems (one missing bracket in a source article once wiped out most of a
+> page), and seeing a long article finally appear complete, with its citations in the right place, was
+> the best part of the work. I hope it is as useful to the next person as it was exciting to build.
+> A step-by-step guide is in [`docs/`](docs/).
+
 Collects Wikipedia articles under a chosen topic, translates them into a
 regional language with Gemini, converts the wikitext so it renders correctly on
 a SciWiki MediaWiki install (no red-linked templates, no broken citations, no
