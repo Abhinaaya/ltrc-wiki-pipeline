@@ -100,21 +100,6 @@ The few phrases the sanitizer has to *generate* itself (e.g. "as of", the
 MeSH/PDB link captions) live in `template_handlers.LABELS` and are Telugu;
 change them if you translate into another language.
 
-### Team article ID assignment
-
-Each member gets a non-overlapping block of 5,000 IDs, so nobody's uploads
-can ever collide on SciWiki. Update the table as people are added.
-
-| Member | START_ID | END_ID | Range size |
-|---|---|---|---|
-| 1 (Sourav) | 10001 | 15000 | 5,000 |
-| 2 | 15001 | 20000 | 5,000 |
-| 3 | 20001 | 25000 | 5,000 |
-| 4 | 25001 | 30000 | 5,000 |
-| 5 | 30001 | 35000 | 5,000 |
-
-Everyone starts with `MAX_ARTICLES = 100` for their first batch and raises
-it later, up to their range's 5,000-article ceiling.
 
 ## 3. Run the pipeline
 
