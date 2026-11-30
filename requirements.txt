@@ -1,0 +1,4 @@
+requests
+pandas
+google-genai
+beautifulsoup4
